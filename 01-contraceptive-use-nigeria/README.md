@@ -70,7 +70,10 @@ Two cultural belief variables were statistically significant in the multivariabl
 Spousal communication variables remained statistically non-significant.
 The model explained 8.7% of the variance in contraceptive use.
 The null hypothesis for Objective 3 (H₀₂) was rejected, indicating that cultural beliefs were associated with contraceptive uptake in the fitted model.
-Dataset Limitations
+
+---
+
+### Dataset Limitations
 The analysis was based on 154 married women aged 18–49 from selected states in Nigeria. Participants were recruited through convenience (snowball) sampling via social networks and completed a self-administered online questionnaire using Google Forms.
 The relatively small, non-probability sample limits the generalisability of the findings to the wider population of married women in Nigeria. The observed contraceptive uptake should therefore not be interpreted as a nationally representative estimate.
 
