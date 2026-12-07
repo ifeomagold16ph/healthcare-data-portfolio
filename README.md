@@ -37,3 +37,4 @@ Open to short-term data projects and collaborations.
 ---
 
 *Contact via LinkedIn*
+https://www.linkedin.com/in/ofili-ifeoma-8a1a43113
