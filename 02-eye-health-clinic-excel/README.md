@@ -26,7 +26,7 @@ The dataset tracks patient demographics, visit reasons, diagnoses, severity, and
 
 ## Dashboard Preview
 
-![Eye Health Service Utilization Dashboard](images/dashboard.jpg)
+![Eye Health Service Utilization Dashboard](dashboard.jpg)
 
 ---
 
