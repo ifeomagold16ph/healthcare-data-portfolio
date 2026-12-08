@@ -24,6 +24,12 @@ The dataset tracks patient demographics, visit reasons, diagnoses, severity, and
 
 ---
 
+## Dashboard Preview
+
+![Eye Health Service Utilization Dashboard](images/dashboard.jpg)
+
+---
+
 ### Key Insights Produced
 - Most common diagnoses: Myopia (20%) and Normal findings (20%)
 - Severity distribution: Mild cases dominate (≈47%)
