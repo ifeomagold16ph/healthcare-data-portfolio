@@ -43,12 +43,15 @@ The dataset tracks patient demographics, visit reasons, diagnoses, severity, and
 1. Repeat Visit Analysis
    
 The analysis identified five patients with repeat visits. This provides insight into patient retention and continuity of care. Clinic management can use repeat-visit data to monitor follow-up patterns, identify returning patients and assess opportunities to improve patient engagement.
+
 2. Patient Demographics
 
 The dashboard shows the distribution of patients by age, gender and city, with Abuja recording the highest number of visits. These insights can help management understand the clinic’s patient population and guide decisions about service accessibility, outreach and resource allocation.
+
 3. Diagnosis Distribution
 
 The analysis identified myopia and normal findings as the two most frequently recorded outcomes, each accounting for 20% of visits. This information can help the clinic understand its consultation patterns and plan relevant patient education and clinical resources.
+
 4. Clinical Severity
    
 The severity analysis provides an overview of the distribution of cases across severity categories. Clinic management can use this information to monitor the types of cases presenting at the clinic and support appropriate clinical planning.
